@@ -1,0 +1,15 @@
+[project]
+name = "sonic-boom"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.7",
+    "numpy>=2.3.3",
+    "pyldb",
+    "scipy>=1.16.2",
+]
+
+[tool.uv.sources]
+pyldb = { git = "https://github.com/usuaero/PyLdB.git" }
